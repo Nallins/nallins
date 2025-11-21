@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Venue Restaurant</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playball&family=Open+Sans:wght@400;600&family=Inter:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bodyy">
+
+    <!-- Hero Section with Navbar -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <!-- DESKTOP NAVBAR -->
+<nav class="navbar navbar-expand-lg d-none d-lg-flex">
+  <div class="container-fluid justify-content-between align-items-center">
+
+    <!-- Brand -->
+    <a class="navbar-brand text-white d-flex flex-column" href="#">
+      <span class="fw-bold fs-3">The Venue</span>
+      <small class="text-white-50 mt-n2">Restaurant</small>
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="navbar-nav d-flex flex-row gap-4">
+      <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="#">About</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="#">Menu</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="#">Delivery</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="#">Blog</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="#">Contact</a></li>
+      
+    </ul>
+
+  </div>
+</nav>
+        <!-- MOBILE NAVBAR -->
+<nav class="navbar navbar-expand-lg d-lg-none">
+  <div class="container-fluid justify-content-between">
+
+    <!-- Brand -->
+    <a class="navbar-brand text-white d-flex flex-column" href="#">
+      <span class="fw-bold fs-4">The Venue</span>
+      <small class="text-white-50 mt-n2">Restaurant</small>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler border-light" type="button" 
+            data-bs-toggle="collapse" data-bs-target="#mobileNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Mobile Menu -->
+    <div class="collapse navbar-collapse animate-menu" id="mobileNav">
+      <ul class="navbar-nav text-center w-100">
+        <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#">Menu</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#">Delivery</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#">Contact</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+        
+        <!-- Hero Content -->
+        <div class="hero-content">
+            <div class="venue">
+            <p class=" main-title playball-font gold-text mb-3" style="font-size: 35px;">The Venue is</p>
+            <h1 class=" sub-titletext-white fw-semibold mb-4" style="font-size: 30px;">An Extraordinary Experience</h1>
+            </div>
+            <p class=" text text-white" style="font-size: 18px;">Lorem ipsum dolor sit amet consectetur. Eget ultricies nunc odio id dolor. Netus dictumst augue eget mauris a eu sit nunc accumsan.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-8">
+                    <div class="row">
+                        <div class="aabt-imgg col-md-6">
+                    <img src="IMAGES/img1.png" alt="Restaurant Interior" class="img-fluid" style="height: 451px; width: 100%; object-fit: cover;">
+                </div>
+                <div class="col-md-6">
+                    <img src="IMAGES/img2.png" alt="Wine Bottles" class="img-fluid" style="height: 451px; width: 100%; object-fit: cover;">
+                </div> 
+                </div>
+                    </div>
+                   
+                
+                <div class=" about-main col-md-4 d-flex align-items-center">
+                    <div class="about-card">
+                        <p class="playball-font gold-text mb-2" style="font-size: 24px;">Something new</p>
+                        <h3 class=" exx fw-semibold mb-3" style="font-size: 24px;">An Extraordinary Experience</h3>
+                        <p style="font-size: 16px;">Lorem ipsum dolor sit amet consectetur. Eget cursus in ultrices sem. Mattis aliquet pharetra id pharetra. Ridiculus lectus aliquet vitae amet at natoque pellentesque magna.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Food for the Soul Section -->
+    <section class="food-section">
+        <div class="food-overlay"></div>
+        <div class="position-absolute top-50 start-50 translate-middle text-center text-white">
+            <h2 class="inter-font fw-semibold mb-3" style="font-size: 30px;">Food for the Soul</h2>
+            <div style="width: 42px; height: 42px; margin: 0 auto ;">
+                <i class="fa-regular fa-circle-play"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Dish Section -->
+    <section class="signature-section">
+        <div class="container">
+            <div class="row">
+                <div class=" signature-box col-md-6">
+                    <div class="signature-card">
+                        <p class="playball-font gold-text text-center mb-3" style="font-size: 24px;">Something new</p>
+                        <h3 class="text-center mb-4" style="font-size: 27px;">Our Signature Dish</h3>
+                        
+                        <div class="star-rating text-center mb-3">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            
+                    
+                        </div>
+                        
+                        <h5 class="text-center mb-2" style="font-size: 18px;">Pork Tenderloin marinated in Green Pepper</h5>
+                        <p class="text-center mb-4" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper/ Veggies</p>
+                        
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <h4 class="fw-semibold" style="font-size: 20px;">$20</h4>
+                        </div>
+                        
+                        <button class="btn btn-gold-outline">Order Now</button>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <img src="IMAGES/Rectangle 5.png" alt="Signature Dish" class="img-fluid" style="height: 500px; width: 100%; object-fit: cover;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section py-5">
+        <div class="container">
+            <div class="text-center mb-4">
+                <p class="playball-font gold-text mb-2" style="font-size: 24px;">5 Stars</p>
+                <h2 class="text-white fw-semibold" style="font-size: 30px;">The Menu</h2>
+                <div class="star-rating mt-3 d-inline-block">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    
+                </div>
+            </div>
+            
+            <div class="row g-4 mt-4">
+                <!-- Starters Menu -->
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <button class="tab-btn mb-4">Starters</button>
+                        
+                        <!-- Menu Items -->
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Pork Tenderloin in Green Pepper</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Shrimp with Garlic</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Wild Mushroom with chicken</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Oysters with baked Potatoes</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Roast Pork</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Main Menu -->
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <button class="tab-btn mb-4">Main</button>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Pork Tenderloin in Green Pepper</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Shrimp with Garlic</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Wild Mushroom with chicken</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Oysters with baked Potatoes</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Roast Pork</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Deserts Menu -->
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <button class="tab-btn mb-4">Deserts</button>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Pork Tenderloin in Green Pepper</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Shrimp with Garlic</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Wild Mushroom with chicken</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Oysters with baked Potatoes</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$20</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                        
+                        <div class="menu-item">
+                            <div class="d-flex justify-content-between align-items-start mb-3">
+                                <div>
+                                    <h6 style="font-size: 18px;">Roast Pork</h6>
+                                    <p class="mb-0" style="color: rgba(0,0,0,0.7); font-size: 16px;">Pork/ Tenderloin/ Green Pepper</p>
+                                </div>
+                                <span class="fw-semibold" style="font-size: 20px;">$17</span>
+                            </div>
+                            <button class="order-btn">Order Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logos Section -->
+    <section class="logo-section">
+        <div class="container">
+            <div class="row justify-content-center g-5">
+                <div class="col-auto">
+                    <img src="IMAGES/logo1.png" alt="Logo 1" class="logo-img rounded-circle">
+                </div>
+                <div class="col-auto">
+                    <img src="IMAGES/logo2.png" alt="Logo 2" class="logo-img rounded-circle">
+                </div>
+                <div class="col-auto">
+                    <img src="IMAGES/logo3.png" alt="Logo 3" class="logo-img rounded-circle">
+                </div>
+                <div class="col-auto">
+                    <img src="IMAGES/logo4.png" alt="Logo 4" class="logo-img rounded-circle">
+                </div>
+                <div class="col-auto">
+                    <img src="IMAGES/logo1.png" alt="Logo 5" class="logo-img rounded-circle">
+                </div>
+                <div class="col-auto">
+                    <img src="IMAGES/logo2.png" alt="Logo 6" class="logo-img rounded-circle">
+                </div>
+                <div class="col-auto">
+                    <img src="IMAGES/logo3.png" alt="Logo 7" class="logo-img rounded-circle">
+                </div>
+                <div class="col-auto">
+                    <img src="IMAGES/logo4.png" alt="Logo 8" class="logo-img rounded-circle">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Section -->
+    <section class="reservation-section">
+        <div class="reservation-overlay"></div>
+        
+        <div class="reservation-form">
+            <div class="text-center mb-5">
+                <p class="playball-font gold-text mb-2" style="font-size: 24px;">5 Stars</p>
+                <h2 class="text-white" style="font-size: 24px;">Make a Reservation</h2>
+            </div>
+            
+            <div class=" formss row g-3 mb-4">
+                <div class="col-md-4">
+                    <input type="text" class="form-control reservation-input" placeholder="11/12/2025">
+                </div>
+                <div class="col-md-4">
+                    <input type="text" class="form-control reservation-input" placeholder="11:00 AM">
+                </div>
+                <div class=" reservation-inputt col-md-4 bg-transparent">
+                    <label for="choices"></label>
+                <select id="text" name="2 persons">
+    <option value="option1">1 person</option>
+    <option value="option2">2+ persons</option>
+             </select>
+
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn reservation-btn" style="max-width: 253px;">Make a Reservation</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row justify-content-between align-items-start">
+                <div class="col-md-4 text-center">
+                    <div class="mb-4">
+                        <h4 class="fw-semibold" style="font-size: 40px;">The Venue</h4>
+                        <p style="font-size: 30px; letter-spacing: 5px;">R E S T A U R A N T</p>
+                    </div>
+                    <p style="font-size: 16px;">Copyright@ 2025 All rights reserved/ This<br>template is made by Grace</p>
+                </div>
+                
+                <div class="col-md-4 text-center">
+                    <p style="font-size: 16px;">Lorem ipsum dolor sit amet consectetur. Nam vulputate duis at viverra enim pellentesque. Et egestas turpis turpis nec aliquam cursus. Et cras vitae netus augue amet.</p>
+                </div>
+                
+                <div class="col-md-3">
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="footer-label">Address</div>
+                        <span style="font-size: 16px;">60 Raymond Opara, Lagos</span>
+                    </div>
+                    <div class="d-flex align-items-center gap-3 mb-3">
+                        <div class="footer-label">Phone</div>
+                        <span style="font-size: 16px;">08038306500,0856576686</span>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <div class="footer-label">Email</div>
+                        <span style="font-size: 16px;">justmaystan@gmai.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const mobileNav = document.getElementById("mobileNav");
+
+  mobileNav.addEventListener("show.bs.collapse", () => {
+    mobileNav.classList.add("show");
+  });
+
+  mobileNav.addEventListener("hide.bs.collapse", () => {
+    mobileNav.classList.remove("show");
+  });
+</script>y
+
+</body>
+</html>

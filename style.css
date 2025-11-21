@@ -1,0 +1,1067 @@
+        /* index thingy*/
+        z
+        
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            height: 900px;
+            background: url('../../../../IMAGES/Navimage.png') center/cover;
+            overflow: hidden;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.63);
+        }
+        
+        .navbar-custom {
+            position: absolute;
+            top: 64px;
+            left: 0;
+            right: 0;
+            background: rgba(0, 0, 0, 0.41);
+        }
+        
+        .hero-content {
+            position: absolute;
+            top: 40%;
+            left: 17%;
+            text-align: center;
+            color: white;
+            width: 924px;
+            height: 169px;
+            
+        }
+        
+        .reservation-box {
+            border: 2px solid white;
+            padding: 20px;
+        }
+        .mobile-menuu{
+            display: none;
+        }
+        /* About Section */
+        .about-section {
+            position: relative;
+            padding: 100px 0;
+        }
+        .about-main{
+            /* background-color: aquamarine; */ */
+            width: 674px;
+            height: 265px;
+            position:absolute;
+            margin-left: 51%;
+            margin-top: 1%;
+        } 
+        .about-card {
+            background: white;
+            border: 1px solid #8d5748;
+            box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.15);
+            padding: 40px 50px;
+            width: 95%;
+        }
+        
+        /* Food Section */
+        .food-section {
+            position: relative;
+            height: 400px;
+            background: url('IMAGES/Rectangle\ 4.png') center/cover;
+        }
+        
+        .food-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.39);
+        }
+        
+        /* Signature Dish Section */
+        .signature-section {
+            padding: 100px 0;
+        }
+        
+        .signature-card {
+            background: white;
+            border: 1px solid #bf8b1a;
+            box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.05);
+            padding: 40px 30px;
+            width: 595px;
+            height: 332px;
+            margin-left: 135px;
+            margin-top: 50px;
+            position: absolute;
+        }
+        .signature-box{
+            /* background-color: blueviolet; */
+        
+            
+        }
+        /* Menu Section */
+        .menu-section {
+            background: rgba(0, 0, 0, 0.88);
+            padding: 20px 0;
+        }
+        
+        .menu-card {
+            background: white;
+            border: 1px solid black;
+            padding: 40px 20px;
+            height: 893px;
+        }
+        
+        .menu-item {
+            margin-bottom: 30px;
+        }
+        
+        .order-btn {
+            background: white;
+            color: #bf8b1a;
+            border: none;
+            padding: 10px 30px;
+            font-size: 16px;
+        }
+        
+        /* Reservation Section */
+        .reservation-section {
+            position: relative;
+            height: 660px;
+            background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1440&h=400&fit=crop') center/cover;
+        }
+        
+        .reservation-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.57);
+        }
+        
+        .reservation-form {
+            position: absolute;
+            width: 789px;
+            height: 55px;
+        }
+        
+        .reservation-input {
+            background: transparent;
+            border: 1px solid rgba(191, 139, 26, 0.65);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+        
+        .reservation-input::placeholder {
+            color: white;
+        }
+        .reservation-inputt{
+             background: transparent;
+            border: 1px solid rgba(191, 139, 26, 0.65);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+
+        }
+         .reservation-inputt::placeholder {
+            color: white;
+        }
+        .reservation-inputt select{
+            background-color: transparent;
+            color: white;
+        }
+         .reservation-inputt select option{
+            color: black;
+         }
+        
+        .reservation-btn {
+            background: rgba(191, 139, 26, 0.6);
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            width: 100%;
+        }
+        
+        /* Footer */
+        .footer-section {
+            background: black;
+            color: white;
+            padding: 50px 40px;
+        }
+        
+        .footer-label {
+            background: rgba(191, 139, 26, 0.54);
+            padding: 10px;
+            width: 106px;
+            text-align: center;
+        }
+        
+        /* Logo Section */
+        .logo-section {
+            background: white;
+            padding: 30px 0;
+            overflow: hidden;
+        }
+        
+        .logo-img {
+            width: 100px;
+            height: 100px;
+            object-fit: cover;
+        }
+        
+        /* Star Rating */
+        .star-rating svg {
+            width: 21px;
+            height: 16px;
+            display: inline-block;
+        }
+        
+        .btn-gold {
+            background: #bf8b1a;
+            color: white;
+            border: 1px solid #bf8b1a;
+        }
+        
+        .btn-gold-outline {
+            background: white;
+            color: rgba(191, 139, 26, 0.7);
+            border: 1px solid #bf8b1a;
+        }
+        
+        .tab-btn {
+            background: white;
+            border: 1px solid #bf8b1a;
+            color: black;
+            font-weight: 600;
+            padding: 20px;
+            width: 165px;
+        }
+
+
+
+        /* menu thingy */
+          body {
+            margin: 0;
+            padding: 0;
+            background: white;
+            font-family: 'Open Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .playball-font {
+            font-family: 'Playball', cursive;
+        }
+        
+        .poppins-font {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gold-text {
+            color: #bf8b1a;
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            height: 450px;
+            background: url('IMAGES/Navimage.png') center/cover;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.63);
+        }
+        
+        .navbar-custom {
+            position: absolute;
+            top: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.41);
+            padding: 10px 0;
+            width: 1440px;
+            max-width: 100%;
+            z-index: 10;
+        }
+        
+        .hero-title {
+            position: absolute;
+            top: 225px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            z-index: 5;
+        }
+        
+        .reservation-box {
+            border: 2px solid white;
+            padding: 20px;
+        }
+        
+        /* Discover Menu Section */
+        .discover-menu {
+            padding: 80px 0;
+            background: white;
+        }
+        
+        /* Menu Category Images */
+        .menu-images {
+            padding: 60px 0;
+        }
+        
+        .menu-img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        
+        /* Menu Cards Section */
+        .menu-cards {
+            padding: 60px 0;
+            background: #f9f9f9;
+        }
+        
+        .menu-card {
+            background: white;
+            border: 1px solid #e0e0e0;
+            border-radius: 10px;
+            padding: 30px 20px;
+        }
+        
+        .menu-card h4 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        
+        .menu-item {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        
+        .menu-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+        }
+        
+        .menu-item h6 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+        
+        .menu-item-desc {
+            color: rgba(0, 0, 0, 0.6);
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        
+        .menu-item-price {
+            color: #bf8b1a;
+            font-weight: 600;
+            font-size: 16px;
+        }
+        
+        .order-btn {
+            background: white;
+            color: #bf8b1a;
+            border: 1px solid #bf8b1a;
+            padding: 8px 20px;
+            font-size: 14px;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        .order-btn:hover {
+            background: #bf8b1a;
+            color: white;
+        }
+        
+        /* Featured Menu Items */
+        .featured-items {
+            padding: 80px 0;
+        }
+        
+        .featured-item {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .featured-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        
+        .featured-content {
+            padding: 20px;
+        }
+        
+        .star-rating {
+            color: #ffc107;
+            margin-bottom: 10px;
+        }
+        
+        /* Reservation Section */
+        .reservation-section {
+            position: relative;
+            height: 660px;
+            background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1440&h=400&fit=crop') center/cover;
+        }
+        
+        .reservation-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.57);
+        }
+        
+        .reservation-form {
+            position: absolute;
+            top: 75px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+        }
+        
+        .reservation-input {
+            background: transparent;
+            border: 1px solid rgba(191, 139, 26, 0.65);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            width: 253px;
+        }
+        
+        .reservation-input::placeholder {
+            color: white;
+        }
+        
+        .reservation-btn {
+            background: rgba(191, 139, 26, 0.6);
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            width: 253px;
+        }
+        
+        /* Footer */
+        .footer-section {
+            background: black;
+            color: white;
+            padding: 50px 40px;
+        }
+        
+        .footer-label {
+            background: rgba(191, 139, 26, 0.54);
+            padding: 10px;
+            width: 106px;
+            text-align: center;
+        }
+
+
+        /* contact */
+        body {
+            margin: 0;
+            padding: 0;
+            background: white;
+            font-family: 'Open Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .playball-font {
+            font-family: 'Playball', cursive;
+        }
+        
+        .poppins-font {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .inter-font {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gold-text {
+            color: #bf8b1a;
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            height: 450px;
+            background: url('IMAGES/Navimage.png') center/cover;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.63);
+        }
+        
+        .navbar-custom {
+            position: absolute;
+            top: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.41);
+            padding: 10px 0;
+            width: 1440px;
+            max-width: 100%;
+            z-index: 10;
+        }
+        
+        .hero-title {
+            position: absolute;
+            top: 225px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            z-index: 5;
+        }
+        
+        .reservation-box {
+            border: 2px solid white;
+            padding: 20px;
+        }
+        
+        /* Contact Section */
+        .contact-section {
+            background: black;
+            color: white;
+            padding: 80px 0;
+        }
+        
+        .contact-info h4 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 47px;
+        }
+        
+        .contact-detail {
+            margin-bottom: 41px;
+            font-size: 18px;
+        }
+        
+        .contact-detail strong {
+            font-weight: 600;
+        }
+        
+        .contact-form-section {
+            padding-left: 100px;
+        }
+        
+        .form-label {
+            color: white;
+            font-size: 18px;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+        
+        .contact-input {
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid white;
+            color: white;
+            padding: 10px 0;
+            width: 100%;
+            outline: none;
+            font-size: 16px;
+        }
+        
+        .contact-input::placeholder {
+            color: rgba(255, 255, 255, 0.6);
+        }
+        
+        .contact-input:focus {
+            border-bottom-color: #bf8b1a;
+        }
+        
+        .send-btn {
+            background: #ecb358;
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            font-size: 16px;
+            margin-top: 30px;
+        }
+        
+        .send-btn:hover {
+            background: #bf8b1a;
+        }
+        
+        /* Reservation Section */
+        .reservation-section {
+            position: relative;
+            height: 660px;
+            background: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1440&h=400&fit=crop') center/cover;
+        }
+        
+        .reservation-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.57);
+        }
+        
+        .reservation-form {
+            position: absolute;
+            top: 75px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 5;
+        }
+        
+        .reservation-input {
+            background: transparent;
+            border: 1px solid rgba(191, 139, 26, 0.65);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            width: 253px;
+        }
+        
+        .reservation-input::placeholder {
+            color: white;
+        }
+        
+        .reservation-btn {
+            background: rgba(191, 139, 26, 0.6);
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            width: 253px;
+        }
+        
+        /* Footer */
+        .footer-section {
+            background: black;
+            color: white;
+            padding: 50px 40px;
+        }
+        
+        .footer-label {
+            background: rgba(191, 139, 26, 0.54);
+            padding: 10px;
+            width: 106px;
+            text-align: center;
+
+
+
+
+        }
+        /* about */
+        body {
+            margin: 0;
+            padding: 0;
+            background: white;
+            font-family: 'Open Sans', sans-serif;
+            overflow-x: hidden;
+        }
+        
+        .playball-font {
+            font-family: 'Playball', cursive;
+        }
+        
+        .poppins-font {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .inter-font {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gold-text {
+            color: #bf8b1a;
+        }
+        
+        /* Hero Section */
+        .hero-section {
+            position: relative;
+            height: 450px;
+            background: url("IMAGES/Navimage.png") center/cover;
+        }
+        
+        .hero-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.63);
+        }
+        
+        .navbar-custom {
+            position: absolute;
+            top: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0, 0, 0, 0.41);
+            padding: 10px 0;
+            width: 1440px;
+            max-width: 100%;
+            z-index: 10;
+        }
+        
+        .hero-title {
+            position: absolute;
+            top: 225px;
+            left: 50%;
+            transform: translateX(-50%);
+            text-align: center;
+            z-index: 5;
+        }
+        
+        .reservation-box {
+            border: 2px solid white;
+            padding: 20px;
+        }
+        
+        /* About Content Section */
+        .about-content {
+            position: relative;
+            padding: 100px 0;
+        }
+        
+        .chef-image {
+            width: 650px;
+            height: 486px;
+            object-fit: cover;
+        }
+        
+        .about-card {
+            background: white;
+            border: 1px solid #8d5748;
+            box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.15);
+            padding: 40px 50px;
+            position: relative;
+            top: 100px;
+            
+        }
+        .something-new{
+        
+
+        }
+        
+        /* Core Values Section */
+        .core-values {
+            padding: 100px 0;
+            background: #f9f9f9;
+        }
+        
+        .value-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+            padding: 30px;
+            height: 267px;
+        }
+        
+        .value-title {
+            font-size: 24px;
+            font-weight: 600;
+            color: black;
+            margin-bottom: 26px;
+            text-align: center;
+        }
+        
+        .value-line {
+            width: 400.5px;
+            height: 2px;
+            background: rgba(191, 139, 26, 0.65);
+            margin: 0 auto 25px;
+        }
+        
+        /* Meet Chefs Section */
+        .meet-chefs {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .chef-card {
+            text-align: center;
+        }
+        
+        .chef-img {
+            width: 290px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 19px;
+        }
+        .chefss img:hover{
+           box-shadow: gray;
+           animation: 0.3s;
+        }
+        /* What They Say Section */
+        .testimonial-section {
+            position: relative;
+            height: 437px;
+            background: url('IMAGES/wts.png') center/cover;
+            margin-bottom: 100px;
+        }
+        
+        .testimonial-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.57);
+        }
+        
+        .dots {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+        }
+        
+        .dot.active {
+            background: #bf8b1a;
+        }
+        
+        /* Reservation Section */
+        .reservation-section {
+            position: relative;
+            height: 400px;
+            background: url('IMAGES/Navimage.png') center/cover;
+        }
+        
+        .reservation-overlay {
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.57);
+        }
+        
+        .reservation-form {
+             position: absolute;
+            width: 789px;
+            height: 55px;
+        }
+        
+        .reservation-input {
+            background: transparent;
+            border: 1px solid rgba(191, 139, 26, 0.65);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+            width: 253px;
+        }
+        
+        .reservation-input::placeholder {
+            color: white;
+        }
+        
+        .reservation-btn {
+            background: rgba(191, 139, 26, 0.6);
+            color: white;
+            border: none;
+            padding: 10px 30px;
+            width: 253px;
+        }
+        
+        /* Footer */
+        .footer-section {
+            background: black;
+            color: white;
+            padding: 50px 40px;
+        }
+        
+        .footer-label {
+            background: rgba(191, 139, 26, 0.54);
+            padding: 10px;
+            width: 106px;
+            text-align: center;
+        }
+        .hamburger-icon{
+            display: none;
+        }
+        .mobile-menu{
+            display: none;
+        }
+        /* White-color toggler icon */
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* Animation classes */
+.animate-menu {
+  transform-origin: top;
+  transition: transform 0.35s ease;
+  transform: scaleY(0);
+}
+
+.animate-menu.show {
+  transform: scaleY(1);
+}
+
+    
+    
+    /* responsiveness */
+@media screen and (max-width: 786px){
+    .bodyy{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* background-color: red; */
+    margin: 0;
+    padding: 0;
+
+    }
+    .linkies a{
+        /* background-color: aqua; */
+        display: none;
+    }
+    .reservation-box{
+        /* background-color: #8d5748; */
+        display: none;
+    }
+    .hamburger-icon{
+        display: block;
+        cursor: pointer;
+        margin-right: 80px;
+    }
+    .hamburger-icon span{
+        display: block;
+        width: 5px;
+        height: 3px;
+        /* margin: 5px; */
+        color: white;
+        margin-left: 10px;
+    }
+    .mobile-menu{
+        display: none;
+        flex-direction: column;
+        
+
+    }
+    .hamburger-icon.mobile-menu.show{
+        display: block;
+    }
+        
+    .navbar-custom {
+        font-size: 20px;
+        
+    }
+    .hero-section{
+      
+        height: 700px;
+        width: 100%;
+        top: 45%;
+        text-align: center;
+    }
+    .venue{
+        
+        display: flex;
+        margin-right: 76%;
+        top: 20%;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        text-align: center;
+    }
+    .main-title{
+        font-size: 2px;
+    }
+    .sub-title{
+        font-size: 1px;
+    }
+    .text {
+        
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        width: 50%;
+        margin-left: -7%;
+        width: 35%;
+        
+    }
+    .container{
+        display: flex;
+        flex-direction: column;
+    }
+    .row{
+    display: flex;
+    flex-direction: column;
+}
+/* .about-card{
+width: 50%;
+
+margin-right: 70%;
+}     */
+
+.about-card{
+    margin-top: 49rem;
+    margin-left: -16rem;
+}
+.exx{
+    
+    width: 60%;
+    
+}
+.signature-card{
+    width: 50%;
+    height: 65%;
+}
+
+.food-section{
+    margin-top: 15rem;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    
+}
+.menu-card{
+    display: flex;
+    flex-direction: column;
+}
+.formss{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* background-color: aqua; */
+    width: 50%;
+    margin-left: 30%;
+}
+.reservation-inputt{
+   width: 65%;
+   margin-right: 30%;
+}
+.footer-section{
+    /* background-color: palevioletred; */
+    width: 100%;
+}
+
+.abt-imgg{
+    object-fit: contain;
+}
+.about-card{
+    width: 100%;
+}
+.aabt-imgg{
+    display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
