@@ -15,36 +15,66 @@
     <section class="hero-section">
         <div class="hero-overlay"></div>
         
-        <!-- Navbar -->
-        <nav class="navbar-custom">
-            <div class="container-fluid px-5">
-                <div class="d-flex justify-content-between align-items-center w-100">
-                    <div class="text-white text-center">
-                        <h5 class="mb-0 fw-semibold" style="font-size: 30px;">The Venue</h5>
-                        <p class="mb-0" style="font-size: 20px; letter-spacing: 3px;">R E S T A U R A N T</p>
-                    </div>
-                    
-                    <div class="linkies d-flex gap-3">
-                        <div class="d-flex gap-3 align-items-center">
-                            <a href="index.html" class="text-white text-decoration-none px-2">Home</a>
-                            <a href="about.html" class="text-white text-decoration-none px-2">About</a>
-                            <a href="menu.html" class="text-white text-decoration-none px-2">Menu</a>
-                            <a href="#" class="text-white text-decoration-none px-2">Delivery</a>
-                            <a href="#" class="text-white text-decoration-none px-2">Blog</a>
-                            <a href="contact.html" class="text-white text-decoration-none px-2">Contact</a>
-                        </div>
-                        <div class="reservation-box">
+                <!-- DESKTOP NAVBAR -->
+<nav class="navbar-custom navbar navbar-expand-lg d-none d-lg-flex">
+  <div class="container-fluid justify-content-between align-items-center">
+
+    <!-- Brand -->
+    <a class="navbar-brand text-white d-flex flex-column" href="#">
+      <span class="fw-bold fs-3">The Venue</span>
+      <small class="text-white-50 mt-n2">Restaurant</small>
+    </a>
+
+    <!-- Desktop Menu -->
+    <ul class="navbar-nav d-flex flex-row gap-4">
+      <li class="nav-item"><a class="nav-link text-white" href="index.html">Home</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="about.html">About</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="menu.html">Menu</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="#">Delivery</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="#">Blog</a></li>
+      <li class="nav-item"><a class="nav-link text-white" href="contact.html">Contact</a></li>
+      <div class="reservation-box">
                             <span class="text-white">Reservations: +23450805678</span>
                         </div>
-                    </div>
-                    <div class="hamburger-icon">
-                            <span>
-                            <i class="fa-solid fa-bars"></i>
-                            </span>
+
+    </ul>
+
+  </div>
+</nav>
+        <!-- MOBILE NAVBAR -->
+<nav class="navbar-custom navbar navbar-expand-lg d-lg-none">
+  <div class="container-fluid justify-content-between">
+
+    <!-- Brand -->
+    <a class="navbar-brand text-white d-flex flex-column" href="#">
+      <span class="fw-bold fs-4">The Venue</span>
+      <small class="text-white-50 mt-n2">Restaurant</small>
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler border-light" type="button" 
+            data-bs-toggle="collapse" data-bs-target="#mobileNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Mobile Menu -->
+    <div class="collapse navbar-collapse animate-menu" id="mobileNav">
+      <ul class="navbar-nav text-center w-100">
+        <li class="nav-item"><a class="nav-link text-white" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#">Delivery</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#">Blog</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="contact.html">Contact</a></li>
+        <div class="reservation-box">
+                            <span class="text-white">Reservations: +23450805678</span>
                         </div>
-                </div>
-            </div>
-        </nav>
+      </ul>
+      
+    </div>
+
+  </div>
+</nav>
         
         <!-- Hero Title -->
         <div class="hero-title">
@@ -404,7 +434,18 @@
         </div>
     </footer>
 
-    <!-- Bootstrap 5 JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  const mobileNav = document.getElementById("mobileNav");
+
+  mobileNav.addEventListener("show.bs.collapse", () => {
+    mobileNav.classList.add("show");
+  });
+
+  mobileNav.addEventListener("hide.bs.collapse", () => {
+    mobileNav.classList.remove("show");
+  });
+</script>
 </body>
 </html>

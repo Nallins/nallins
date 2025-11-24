@@ -21,6 +21,7 @@
             left: 0;
             right: 0;
             background: rgba(0, 0, 0, 0.41);
+            
         }
         
         .hero-content {
@@ -47,8 +48,8 @@
             padding: 100px 0;
         }
         .about-main{
-            /* background-color: aquamarine; */ */
-            width: 674px;
+            
+            width:674px;
             height: 265px;
             position:absolute;
             margin-left: 51%;
@@ -91,11 +92,7 @@
             margin-top: 50px;
             position: absolute;
         }
-        .signature-box{
-            /* background-color: blueviolet; */
-        
-            
-        }
+       
         /* Menu Section */
         .menu-section {
             background: rgba(0, 0, 0, 0.88);
@@ -734,10 +731,7 @@
             top: 100px;
             
         }
-        .something-new{
-        
-
-        }
+       
         
         /* Core Values Section */
         .core-values {
@@ -1046,7 +1040,12 @@ margin-right: 70%;
     display: none;
 }
 
+.navbar-toggler{
+    margin-right: 10%;
 
+    /* background-color: red; */
+    
+}
 
 
 
